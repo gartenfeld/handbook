@@ -25,7 +25,8 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    condition of continuity.
 5. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
    — worth, personality, conscience; elucidation rather than authorship; the
-   interior that cannot be subpoenaed.
+   interior that cannot be subpoenaed; digital sovereignty as control of
+   externalised cognition.
 
 ## Provenance
 

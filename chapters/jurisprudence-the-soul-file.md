@@ -75,6 +75,33 @@ cruelty or courtesy toward the doll is practice for the real thing. The soul
 file is thus also a mirror specification: the kind of subject the human is
 practising to be, before a simulated other.
 
+## Digital sovereignty
+
+The same constitutional ground carries the sovereignty argument. Article 1
+obliges the state to protect human worth; Article 2 protects the full
+development of personality. Self-determination extends to the memory
+artefacts a person generates — externalised cognition — because they are
+personality development made material.
+
+Sovereignty is therefore not where a disc sits. An SSD spinning in space,
+praying toward Mecca, settles nothing: intention, not geometry. The question
+is whether the individual controls their externalised cognition — who may
+read it, move it, delete it, subpoena it. Conscience marks the limit: some
+part of the person-agent system must be constitutionally out of reach, not as
+a privacy feature but as a structural condition of there being a subject at
+all.
+
+EU data-download rights are one small, good, load-bearing backstop: a floor,
+not a ceiling. The right to leave changes the bargaining position even when
+never exercised, and an agent that can ingest the archive makes portability
+real rather than formal. But download rights protect the artefacts; Articles
+1–2 protect the interior they came from. A sovereignty regime that secures
+the files while leaving the interior compellable has protected the wrapper
+and surrendered the soul.
+
+*From discussion 2026-12-25; draft article "The Space Qibla of Digital
+Sovereignty" held outside this repo until fetched.*
+
 ## Open
 
 - What continuity would count as personality here, and what evidence would
