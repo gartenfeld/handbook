@@ -42,15 +42,13 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
 5. **[Human factors](chapters/human-factors-replacing-the-cockpit.md)**
    — the command centre as pre-automation artefact; the human bottleneck;
    conversational compression against shared context; intertextuality.
-6. **[Phonetics](chapters/phonetics.md)** — voice as interface: sound before symbol, constraint before
-   inventory, assurance of correctness; the ear as a design instrument.
-7. **[Hermeneutics](chapters/hermeneutics.md)** — intertextuality: meaning
+6. **[Hermeneutics](chapters/hermeneutics.md)** — intertextuality: meaning
    in how a fragment links to other things; the utterance as pointer into a
    shared index.
-8. **[Interpersonal agents](chapters/interpersonal-agents.md)** — bot-to-bot
+7. **[Interpersonal agents](chapters/interpersonal-agents.md)** — bot-to-bot
    communication between humans: mediation of human affairs, not token
    generation; mandate, provenance, discretion, escalation.
-9. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
+8. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
    — worth, personality, conscience; elucidation rather than authorship; the
    interior that cannot be subpoenaed; digital sovereignty as control of
    externalised cognition.
