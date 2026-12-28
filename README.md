@@ -20,7 +20,7 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    the uncanny over-weighting of the trivial; projection.
 3. **Pragmatics** — vocative calibration, presupposition as a salience cue,
    situated meaning; performed intimacy as evidence of its absence.
-4. **Information engineering** — user models and their wrappers, inspectable
+4. **Systems engineering** — user models and their wrappers, inspectable
    state, constraint before inventory, memory architecture as the material
    condition of continuity.
 5. **Phonetics** — voice as interface: sound before symbol, constraint before
