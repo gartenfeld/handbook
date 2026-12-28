@@ -69,3 +69,45 @@ chapter. Optimisation lowers the price of attention; it does not
 decide where attention goes. Confusing the two produces an agent that
 is cheap and inattentive, or thorough and ruinous, when the design goal
 is neither.
+
+### The central concern: duct tape or perennial?
+
+Recognising jerry-rigging as jerry-rigging — and perennial structure
+as perennial — is not a preliminary to engineering. It is a central
+concern of engineering, and getting it wrong in either direction is
+expensive: cathedrals built on scaffolding, or load-bearing structure
+dismissed as scaffolding and torn out.
+
+The harness is the sharpest case. Every harness decision — loop
+termination, tool ordering, context compression, error escalation — is
+a cognitive decision the model no longer has to make: frozen, brittle
+reasoning, a prosthetic fitted to a particular model's capability gaps.
+Harness complexity is therefore an inverse proxy for model trust, and
+harnesses accumulate capability debt: code written to babysit an older
+model becomes actively hostile to a newer one that no longer needs
+babysitting on those dimensions. The intent-tuning years are the
+historical exhibit. Intent taxonomies and dialogue graphs encoded
+distrust of a model that could not yet understand; the engineers were
+not stupid, the plant genuinely could not do it. The failure was
+treating a capability gap as a permanent architecture.
+
+The cases sort by difficulty. Some problems are already trivial
+elsewhere — an agent operating GitHub, responding to events, reading
+code-switching words aloud. The future is not evenly distributed, and
+imagination here is mostly noticing which problems are solved one
+valley over; duct tape applied to those is pure waste. Harder cases
+have a latent setpoint: whether a pattern like intent detection
+disappears entirely, or some residue survives because classification is
+sometimes genuinely what is wanted. Those cannot be settled by
+imagination alone. They need structured empiricism: experiments run
+with consistent metrics, intermediate states logged as data, results
+accumulated into something transferable — because unstructured
+spaghetti-throwing, however legitimate as system identification, dies
+with the project that threw it.
+
+The discipline, stated as a routine question for every piece of
+structure: is this perennial, or is this a prosthetic for a model two
+generations old? Asked routinely, that question is the difference
+between engineering and duct tape with a roadmap. See David Rosson,
+"On structured empiricism" (April 2026), for the control-theoretic
+framing: observability, controllability, servo versus regulator.
