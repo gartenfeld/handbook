@@ -1,5 +1,9 @@
 # Handbook on Designing Personal Agents
 
+![Galatea, half clay, half marble, midsummer garland](assets/galatea.webp)
+
+*Half clay, half marble, garland intact. The sculpting is never finished; that is the thesis.*
+
 Compiled Markdown, grown gradually from discussion. The method is the subject:
 discussion, then notes, then a brief publicly consumable piece — a dialectical
 progression in which the artefact exists first and intentionality is attributed
