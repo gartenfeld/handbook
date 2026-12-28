@@ -61,6 +61,48 @@ speech system: one designed for compression against shared context. The
 cockpit optimises for the human as monitor. The conversation optimises for
 the human as judge, called in only where judgement is the scarce resource.
 
+## Conversational ergonomics
+
+*From discussion 2026-12-28, on the predecessor discipline of conversation
+design.*
+
+Conversation design — the 2010s profession of conversation designers,
+meetups, sample dialogues read aloud — designed dialogues for narrow
+machines: intents enumerated, utterances collected, slots filled, decision
+trees drawn, happy path and error paths scripted. The landscape has
+completely shifted, and its inheritance sorts into three piles:
+
+- **Pragmatics** takes the perennial part: Grice's maxims and everything
+  built on them — be brief and relevant, move the conversation forward,
+  use context, don't teach commands. These were never about the
+  technology; they describe conversation itself.
+- **Systems engineering** takes the intent-and-graph machinery as a
+  history footnote. An LLM does not need its intents enumerated, and a
+  decision tree over open language is a cage. What replaced it: memory,
+  skills, context, and the different kinds of retrieval.
+- **Human factors** takes the middle layer: the design principles for a
+  conversational agent. Repair when the conversation breaks — where the
+  old discipline knew quality lives, the happy path being the easy part.
+  Confirmation matched to risk, implicit for low stakes, explicit for the
+  irreversible. Turn-taking. Not blaming the user. Setting expectations
+  the system can actually meet. Reading the dialogue aloud.
+
+This layer is closer to **ergonomics** than to contracting: the fit
+between the human and the interaction, including when it fails. Don Norman
+and the Nielsen Norman Group have a large body of design principles here,
+and many port from visual UI to speech interface with little loss:
+visibility of system status becomes saying what was understood; error
+recovery becomes repair; user control and freedom becomes handing back
+the turn; recognition rather than recall becomes resolving the pointer
+against shared context instead of demanding it be spelled out. Mining
+that literature, and testing each principle for the port, is research
+this chapter owes.
+
+The distinction from the neighbours: pragmatics says what a turn means;
+ergonomics says what operating this agent feels like across turns,
+including the failures; systems engineering builds the machinery that
+makes both true.
+
 ## Open
 
 - What is the review-burden ceiling: how many concurrent agent threads can
