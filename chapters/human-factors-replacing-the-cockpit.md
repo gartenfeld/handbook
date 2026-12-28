@@ -61,20 +61,6 @@ speech system: one designed for compression against shared context. The
 cockpit optimises for the human as monitor. The conversation optimises for
 the human as judge, called in only where judgement is the scarce resource.
 
-## Intertextuality
-
-Tangentially, this is what David's supervisor Mikko Tolonen researches:
-intertextuality. Meaning in interpretation — hermeneutics — is not entirely
-in the text fragment itself; it is in how the fragment links to other things.
-*Pale Fire* and hyperlinks are the standing exhibits: a text whose sense
-lives in its commentary, its cross-references, its links outward.
-
-The conversational interface is intertextual in exactly this sense. An
-utterance means what it points to. Its sense is carried by the background
-contexts it links into — the archive, the goal tree, the prior discussion —
-not by the words on the surface. A dashboard tries to make each screen
-self-contained; a conversation trusts the links.
-
 ## Open
 
 - What is the review-burden ceiling: how many concurrent agent threads can
