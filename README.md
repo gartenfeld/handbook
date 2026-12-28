@@ -27,8 +27,10 @@ be held to.
 
 Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
 
-1. **Phenomenology** — materiality and the artefact: the object objects;
-   permanence bought at the cost of mental power; externalised cognition.
+1. **[Phenomenology](chapters/phenomenology.md)** — materiality and the
+   artefact: the object objects; permanence bought at the cost of mental
+   power; externalised cognition. Philosophy of mind in parallel where it
+   changes design decisions — extended mind the clear case.
 2. **Social psychology** — salience and significance: remembering derived
    from a hierarchy of goals, not mention frequency; delight, offence, and
    the uncanny over-weighting of the trivial; projection.
