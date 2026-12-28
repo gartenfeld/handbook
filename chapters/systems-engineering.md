@@ -50,3 +50,22 @@ The governing principle is **consistent commitments, compartmentalised informati
 - Correct or delete a source and inspect the affected wiki pages, graph relationships and retrieval results.
 
 Visible proposals, provenance and unresolved disagreements allow humans to steer without reviewing every intermediate exchange. Fast agent agreement must not silently become human agreement.
+
+### Optimisation: spend tokens only where judgement is
+
+Token expenditure is a design variable, not a fixed cost of thinking.
+A whole class of engineering effort exists to keep mechanical work out
+of the language model: caching, local indexes, deterministic tools.
+Searching years of journal entries is the clear case — a local setup
+with an index answers in milliseconds what a model would otherwise
+re-read, re-scan and re-pay for on every query. The model should be
+spent where judgement is: interpreting what the search returned, not
+performing the search.
+
+This is the engineering half of token economics. The other half —
+deciding what warrants deeper expenditure at all — belongs to salience
+and the goal hierarchy, and is treated in the social psychology
+chapter. Optimisation lowers the price of attention; it does not
+decide where attention goes. Confusing the two produces an agent that
+is cheap and inattentive, or thorough and ruinous, when the design goal
+is neither.
