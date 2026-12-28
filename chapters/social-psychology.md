@@ -61,3 +61,34 @@ a bill attached.
 So token economics is not an engineering footnote about cost. It is
 where salience becomes visible as behaviour: the user cannot see the
 budget, only whether the spend landed where significance was.
+
+## Trust beyond prediction
+
+Prediction is the engineer's reduction of trust: not wrong, only thin.
+A sufficiently reliable appliance is predicted; a friend is trusted.
+The difference is not accuracy but what happens when the prediction
+fails.
+
+Trust in human use has layers beyond forecast. Vulnerability accepted:
+to trust is to make oneself woundable by the other, knowing it —
+prediction reduces exposure, trust increases it deliberately because
+the relationship is worth the exposure. Goodwill under discretion: not
+merely that the other will repeat past behaviour, but that in the
+unscripted case, the gap in the mandate, freedom will be used for the
+person and not merely near them; no track record certifies this,
+because the discretionary case is the one that has not happened yet.
+Repair: trust includes an expectation about failure. The trusted party
+is not the one who never fails but the one whose failure will be
+owned and turned from. Betrayal is not prediction error; it is
+failure without turning, or goodwill revealed as performance.
+
+For agent design the consequence is direct. Mandates, registers and
+inspectable state make behaviour predictable and authority checkable;
+they do not by themselves make an agent trustworthy in the human
+sense, and a user who only predicts their agent has a tool, not a
+confidant. The confidant half of the design lives where prediction
+runs out: discretion exercised for the person, vulnerability honoured
+rather than exploited, failure repaired without theatre. Discretion
+is therefore granted in small amounts and watched — which is not a
+limitation of the design but a description of how trust is actually
+built.
