@@ -32,7 +32,10 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    conversational compression against shared context; intertextuality.
 6. **Phonetics** — voice as interface: sound before symbol, constraint before
    inventory, assurance of correctness; the ear as a design instrument.
-7. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
+7. **[Interpersonal agents](chapters/interpersonal-agents.md)** — bot-to-bot
+   communication between humans: mediation of human affairs, not token
+   generation; mandate, provenance, discretion, escalation.
+8. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
    — worth, personality, conscience; elucidation rather than authorship; the
    interior that cannot be subpoenaed; digital sovereignty as control of
    externalised cognition.
