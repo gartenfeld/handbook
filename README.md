@@ -5,25 +5,27 @@ discussion, then notes, then a brief publicly consumable piece — a dialectical
 progression in which the artefact exists first and intentionality is attributed
 afterwards, signed once shaped.
 
-Grounded in theory across domains: philosophy of mind and phenomenology, social
-psychology, pragmatics, systems engineering, human factors.
+Chapters follow fields of study. Each field supplies its own concepts and its
+own standard of evidence; the design questions change with the discipline
+asking them.
 
 ## Chapters
 
 Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
 
-1. [The soul file](chapters/01-the-soul-file.md) — lexicography, conscience,
-   and the user model with a wrapper around it.
-2. Salience — significance derived from a hierarchy of goals, not mention
-   frequency; presupposition as a cue.
-3. Artefact and materiality — the object objects; permanence bought at the
-   cost of mental power.
-4. Engineered care — the ancestral triple; warmth as an optional, refusable
-   nudge, never policing.
-5. Vocative calibration — pragmatics of address; performed intimacy as
-   evidence of its absence.
-6. Digital sovereignty — memory artefacts as externalised cognition; control,
-   not location.
+1. **Phenomenology** — materiality and the artefact: the object objects;
+   permanence bought at the cost of mental power; externalised cognition.
+2. **Social psychology** — salience and significance: remembering derived
+   from a hierarchy of goals, not mention frequency; delight, offence, and
+   the uncanny over-weighting of the trivial; projection.
+3. **Pragmatics** — vocative calibration, presupposition as a salience cue,
+   situated meaning; performed intimacy as evidence of its absence.
+4. **Information engineering** — user models and their wrappers, inspectable
+   state, constraint before inventory, memory architecture as the material
+   condition of continuity.
+5. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
+   — worth, personality, conscience; elucidation rather than authorship; the
+   interior that cannot be subpoenaed.
 
 ## Provenance
 
