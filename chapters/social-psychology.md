@@ -33,20 +33,6 @@ unintentional ones, are diagnostic precisely because the performer
 believes it. Corporate filler, stocked vocatives and significance
 theatre all flip attribution from attention to technique.
 
-## Envy's two conversions
-
-Kateus levels down, Neid reaches up; each conversion builds something
-and taxes something. An agent sits inside its user's envy economy
-whether it knows it or not. What it must never optimise for is the
-elephant question — living in one's head worrying what others think.
-
-## Permission to try
-
-Ingenuity as a refusal to be embarrassed by the prototype. The fear of
-looking ridiculous is the tax most ideas die of. An agent can lower or
-raise that tax: ridicule-free drafting lowers it; performed judgement
-raises it.
-
 ## Engineered care
 
 Simulated longer-horizon concern, stated positively: non-hostility,
