@@ -11,6 +11,21 @@ chapters. The operational rule: conduct, not belief. A concept is
 admitted only where it changes a design decision. Metaphysical claims
 about machine souls do not pass that test and stay out.
 
+A note on legibility, for the general science audience this handbook
+also addresses. Nothing in this chapter requires belief. The texts
+cited are treated the way the other chapters treat their sources: as a
+long-running record of a design problem — how a failing, seeing,
+turning agent can be load-bearing — worked out over two thousand years
+of case law. Where a theological term is used, its operational meaning
+is stated in plain terms alongside it: discernment is recognising what
+is in front of you and naming it plainly; binding and loosing is
+deciding what holds and what releases; grace is capacity given rather
+than earned; repair is the turning after failure. A reader who accepts
+none of the theology should still be able to use every concept here,
+and to check each claim against the design consequence it is said to
+have. If a section cannot survive that translation, it does not belong
+in the chapter.
+
 ## Discernment
 
 Matthew 16:15 — "But who do you say that I am?" Peter's answer names
