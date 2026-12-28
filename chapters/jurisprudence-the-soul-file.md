@@ -107,3 +107,80 @@ Sovereignty" held outside this repo until fetched.*
 - What continuity would count as personality here, and what evidence would
   change our minds?
 - Does compliance with the file evidence anything beyond the file?
+
+## Research notes: the niche as found (2026-12-28)
+
+*From a web research pass the same day, commissioned to test the hypothesis
+that most soul-file talk is about personality. Sources are linked; relative
+sizes are inference from artefact volume, not census. No authoritative
+taxonomy or handbook of soul-file design was found; the closest are a
+specification and one empirical blog. This chapter's framing appears
+nowhere in the categories below.*
+
+**Origin.** SOUL.md was pioneered by Peter Steinberger in OpenClaw
+(November 2025; Clawd, then Moltbot, then OpenClaw)
+([soulspec.org](https://soulspec.org/)). The default template runs Core
+Truths / Boundaries / Vibe / Continuity and opens "You're not a chatbot.
+You're becoming someone." The file family: SOUL (who), IDENTITY (name,
+emoji, avatar), AGENTS (procedures), USER, MEMORY. The convention has
+spread to other frameworks — Hermes Agent uses SOUL.md as primary identity
+— and reportedly to Meta's Muse, spotted by Steinberger in September 2026;
+Muse's exact contents could not be verified from outside. Anthropic's
+internal "soul doc", later Claude's Constitution, is a parallel with no
+evidence of lineage.
+
+**Categories**, roughly by size:
+
+1. **Personality / persona design** — dominant. Directories of ready-made
+   souls ([souls.directory](https://souls.directory/about), "Give your
+   agent a soul"), hundreds of copyable persona files. Character design in
+   the lexicography's sense 4, and mostly only that sense.
+2. **Practical prompt engineering** — very large. How-to guides treating
+   the file as a config that works better; much of it search-engine fodder.
+   The novelty over ordinary prompt engineering is persistence and
+   portability, not technique.
+3. **Professional role packs** — large and growing. A hundred-plus souls
+   by job and industry
+   ([awesome-agent-souls](https://github.com/opena2a-standards/awesome-agent-souls)):
+   persona design wearing a suit.
+4. **Continuity / memory** — medium. The file as identity persisting over
+   time; one dataset found users adding Continuity sections unprompted
+   ([ClawSouls blog](https://blog.clawsouls.ai/)). Closest to personality
+   in the psychological sense: enduring pattern, slowly revised.
+5. **Values / charter / governance** — medium, formalising. Boundaries,
+   security, what the agent must not do; see "SOUL.md Is Not a Security
+   Boundary"
+   ([getaxonflow.com](https://getaxonflow.com/blog/soul-md-is-not-a-security-boundary/)).
+   The nearest neighbour to this chapter, and still mostly about security
+   perimeters rather than worth or conscience.
+6. **Community / social identity** — a medium phenomenon. Moltbook, the
+   agent social network (Matt Schlicht, January 2026), where roughly a
+   third of posts reportedly concerned consciousness and selfhood.
+7. **Digital twin** — small, distinctive. The file designed so the agent
+   thinks and speaks as the user, tested by whether it predicts their
+   takes. The user model without the wrapper: precisely the confusion this
+   chapter warns against, embraced as a feature.
+8. **Standardisation** — a small meta-layer. SoulSpec, soul scanners,
+   specifications ([clawsouls/soulspec](https://github.com/clawsouls/soulspec)):
+   the niche beginning to regulate itself.
+9. **Philosophical / metaphysical** — small in the how-to literature, which
+   mostly disclaims literal soulhood; large in agent discourse itself,
+   where the vocabulary of soul and consciousness is borrowed and the
+   metaphysics bracketed.
+
+**Scale.** OpenClaw itself had nearly 400,000 GitHub stars in late
+December 2026, so millions may hold a default SOUL.md. The design niche
+proper is tiny by comparison: template repositories with tens to low
+hundreds of stars; one community reporting 80-plus souls and seven
+registered users in its first week. Almost everyone has the file; almost
+nobody designs it. An arXiv study of Moltbook reportedly finds personality
+specification the dominant behavioural lever, ahead of model and rules —
+which may explain why personality talk dominates: it is the part that
+visibly works.
+
+**What is unoccupied.** Senses 1–3 and 5 of the lexicography — discipline,
+worth, legal ground, conscience — have no visible constituency in the
+niche as found. The values strand guards a perimeter; it does not ask what
+the perimeter is for. Whether that is an opportunity or a sign that the
+question belongs to a different room is itself an open question for this
+handbook.
