@@ -1,4 +1,4 @@
-# Human Factors — Replacing the Cockpit
+# Human Factors
 
 *Seed chapter, 2026-12-28. From discussion the same day; not yet a piece.*
 
