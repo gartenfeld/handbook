@@ -31,18 +31,18 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    artefact: the object objects; permanence bought at the cost of mental
    power; externalised cognition. Philosophy of mind in parallel where it
    changes design decisions — extended mind the clear case.
-2. **Social psychology** — salience and significance: remembering derived
+2. **[Social psychology](chapters/social-psychology.md)** — salience and significance: remembering derived
    from a hierarchy of goals, not mention frequency; delight, offence, and
    the uncanny over-weighting of the trivial; projection.
-3. **Pragmatics** — vocative calibration, presupposition as a salience cue,
+3. **[Pragmatics](chapters/pragmatics.md)** — vocative calibration, presupposition as a salience cue,
    situated meaning; performed intimacy as evidence of its absence.
-4. **Systems engineering** — user models and their wrappers, inspectable
+4. **[Systems engineering](chapters/systems-engineering.md)** — user models and their wrappers, inspectable
    state, constraint before inventory, memory architecture as the material
    condition of continuity.
 5. **[Human factors](chapters/human-factors-replacing-the-cockpit.md)**
    — the command centre as pre-automation artefact; the human bottleneck;
    conversational compression against shared context; intertextuality.
-6. **Phonetics** — voice as interface: sound before symbol, constraint before
+6. **[Phonetics](chapters/phonetics.md)** — voice as interface: sound before symbol, constraint before
    inventory, assurance of correctness; the ear as a design instrument.
 7. **[Hermeneutics](chapters/hermeneutics.md)** — intertextuality: meaning
    in how a fragment links to other things; the utterance as pointer into a
