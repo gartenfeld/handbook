@@ -13,6 +13,16 @@ Chapters follow fields of study. Each field supplies its own concepts and its
 own standard of evidence; the design questions change with the discipline
 asking them.
 
+## Ambition
+
+The aim is a real handbook: properly compiled, genuinely useful, of the kind
+a practitioner reaches for and trusts. That means gathering input from
+experts in these fields — phenomenologists, phoneticians, jurists, human
+factors engineers — and backing every chapter with heavy agentic research:
+sources read, claims checked, provenance kept. The seeds below are where the
+discussions happened to start, not the standard the finished chapters will
+be held to.
+
 ## Chapters
 
 Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
