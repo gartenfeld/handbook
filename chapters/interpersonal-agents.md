@@ -61,3 +61,36 @@ drafted, who decides.
   would have settled differently?
 - When both agents know their humans well, whose salience hierarchy wins a
   scheduling conflict — and should either human ever learn that it happened?
+
+## Neighbouring fields
+
+Notes, 2026-12-28, on which established fields bear on this chapter, roughly
+in order of closeness.
+
+- **Social psychology** (own chapter): salience, projection, performed
+  warmth, how people read each other through intermediaries. The deepest
+  overlap.
+- **Pragmatics** (own chapter): presupposition, implicature, what an
+  utterance commits its speaker to when the speaker is an agent speaking
+  for a human.
+- **Human–computer interaction / CSCW**: computer-supported cooperative
+  work is the field of mediation between people through systems —
+  groupware, awareness, coordination mechanisms.
+- **Multi-agent systems**: the engineering side — negotiation protocols,
+  mandate and delegation, agent communication languages. This chapter is
+  the human-facing half of that field.
+- **Sociology of technology / actor-network theory**: delegation to
+  non-human actors, inscription of programmes of action. Latour's
+  door-closer is an ancestor of the scheduling agent.
+- **Diplomatic studies / negotiation theory**: envoys with limited
+  mandates, plenipotentiaries, ratification. The agent as chargé d'affaires
+  is not a metaphor; it is the job description.
+- **Law of agency**: actual doctrine — actual vs apparent authority,
+  fiduciary duty, when the principal is bound by the agent's acts.
+  Jurisprudence territory, but the interpersonal case is where it bites.
+  Centuries of doctrine on exactly "what may my agent settle, and when am I
+  bound" make it the candidate with teeth if another chapter is wanted.
+- **Communication studies**: mediated communication, channel richness, what
+  survives compression between two humans via their bots.
+- **Game theory / mechanism design**: when both agents optimise for their
+  humans, whose equilibrium; scheduling conflicts as mechanism design.
