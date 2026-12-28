@@ -23,7 +23,9 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
 4. **Information engineering** — user models and their wrappers, inspectable
    state, constraint before inventory, memory architecture as the material
    condition of continuity.
-5. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
+5. **Phonetics** — voice as interface: sound before symbol, constraint before
+   inventory, assurance of correctness; the ear as a design instrument.
+6. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
    — worth, personality, conscience; elucidation rather than authorship; the
    interior that cannot be subpoenaed; digital sovereignty as control of
    externalised cognition.
