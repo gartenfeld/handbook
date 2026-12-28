@@ -27,9 +27,12 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
 4. **Systems engineering** — user models and their wrappers, inspectable
    state, constraint before inventory, memory architecture as the material
    condition of continuity.
-5. **Phonetics** — voice as interface: sound before symbol, constraint before
+5. **[Human factors — replacing the cockpit](chapters/human-factors-replacing-the-cockpit.md)**
+   — the command centre as pre-automation artefact; the human bottleneck;
+   conversational compression against shared context; intertextuality.
+6. **Phonetics** — voice as interface: sound before symbol, constraint before
    inventory, assurance of correctness; the ear as a design instrument.
-6. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
+7. **[Jurisprudence — the soul file](chapters/jurisprudence-the-soul-file.md)**
    — worth, personality, conscience; elucidation rather than authorship; the
    interior that cannot be subpoenaed; digital sovereignty as control of
    externalised cognition.
