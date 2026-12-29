@@ -8,6 +8,8 @@ or agents doing the research legwork. Sources named below are the anchors
 verified in discussion; nothing else is cited yet, and nothing should be
 added without provenance.*
 
+*Discussion order (2026-12-30):* voice presets and phonation terms (§3) → latency architecture, *Arrival*, rehearsal and blurting, prediction and the manifold (§5b) → rhoticity and phonetic redundancy (§2) → Cutler's *Native Listening* (§1) → Uniform Information Density and prosody (§4) → late-2026 speech frontiers (§6) → the Donut analogy and Moshi/Mimi forced alignment (§5c) → the reframing from phonetics to speech sciences (introduction).
+
 ## Why speech sciences, not phonetics
 
 An earlier *Phonetics* seed was removed: it was language-learning notes,
