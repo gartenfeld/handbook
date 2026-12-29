@@ -35,6 +35,19 @@ Durable versus perishable, as a working test:
   voice preset that sounds off this month; a code-switch that lands in the
   wrong accent.
 
+*Note on the plural.* Speech is one phenomenon, but nineteenth- and
+twentieth-century departments sliced it four ways: physics and telecoms
+engineering (acoustics, Bell Labs, signal processing), medicine (vocal-tract
+physiology, audiology, pathology), the humanities (philology, linguistics)
+and experimental psychology (perception, attention). Each guild kept its own
+instruments, journals and funding, so none ceded the whole object, and a
+natural field became "interdisciplinary" instead of a discipline. *Speech
+Sciences* quietly confesses that history: a federation of methods orbiting
+one object. It is also cleaner than *Speech and Hearing Sciences*, which
+reads as clinical, or *Speech Communication*, which outsiders hear as public
+speaking. The irony: conversational voice agents are among the first
+engineering problems to force all four back into the same room at once.
+
 ### Blanks to fill / Open questions for contributors (humans or agents)
 
 - Where exactly is the line between this chapter and pragmatics (meaning of
