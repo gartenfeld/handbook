@@ -52,7 +52,3 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    — worth, personality, conscience; elucidation rather than authorship; the
    interior that cannot be subpoenaed; digital sovereignty as control of
    externalised cognition.
-9. **[Theology](chapters/theology.md)** — conduct, not belief:
-   discernment, binding and loosing, repair, sufficient grace,
-   conscience; concepts admitted only where they change a design
-   decision.
