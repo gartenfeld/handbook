@@ -56,3 +56,7 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    as a stance within the field: agentic machines as extension of Kantian
    agency, not possession; constitutive resistance versus tax friction;
    functional understanding as a language game's threshold.
+10. **[Speech sciences](chapters/speech-sciences.md)** — the durable human
+    side of the voice channel: native listening, redundancy and speed,
+    phonation and the uncanny, information density and prosody,
+    scaffolding and the orthography bridge.
