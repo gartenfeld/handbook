@@ -269,10 +269,28 @@ on it.
   emission: the whole manifold present at each step, but only one token
   out at a time.
 
-**Rehearsal versus blurting.** Humans who speak fluently on hard topics
-have usually rehearsed: formulations cached through prior tellings. The
-un-rehearsed speaker blurts and repairs. **Glibness** — fluent surface
-without depth — is the human failure of over-cached speech.
+**Speech is irretractable.** Once words leave the mouth they cannot be
+taken back. Culture and social life are built around that fact. Humans
+therefore switch between two production modes:
+
+- **Rehearsal**, in careful situations. The whole utterance is built
+  off-line and speech becomes playback. A pause before speaking is a
+  signal in its own right: the words were weighed.
+- **Blurting**, in natural conversation. The draft is skipped, so the
+  reply fits the moment rather than a plan. The cost is half-formed words
+  that cannot be retracted, only repaired.
+
+**Prediction does the work in between.** Blurting is not production
+without planning; it is production where prediction stands in for the
+draft. The brain continuously forecasts both the other person's next word
+and the shape of its own reply. The mechanism that lets a listener finish
+someone else's sentence is turned inward on one's own output, so speaking
+can start before the whole utterance has been consciously assembled.
+
+**Rehearsal versus blurting, in agents.** Humans who speak fluently on
+hard topics have usually rehearsed: formulations cached through prior
+tellings. The un-rehearsed speaker blurts and repairs. **Glibness** —
+fluent surface without depth — is the human failure of over-cached speech.
 
 That diagnosis does not transfer cleanly to LLMs. A model's fluency is not
 staged rehearsal over thin understanding; its depth is not staged at all —
@@ -332,6 +350,14 @@ side by side, aligned, each usable by the tools that need it.
 - Design rule for the multimodal lane: which tokens always get a visual
   anchor on first mention? (Candidates: technical compounds, names,
   numbers — overlap with section 2's low-redundancy classes.)
+- Canonical sources for prediction in conversational production
+  (forecasting the partner's next word and one's own reply), added with
+  provenance.
+- Irretractability for agents: a streamed spoken reply cannot be
+  retracted either, while a text reply can be edited. When should a voice
+  agent rehearse (draft fully, then play back) and when should it blurt
+  (stream and repair)? Does a deliberate pause carry the same
+  "words were weighed" signal from a machine?
 - Is the *Arrival* inversion more than an analogy? What would it predict
   about where streaming speech agents should pause, plan, or repair?
 - How should an agent signal, in speech, that it is crossing the seam —
