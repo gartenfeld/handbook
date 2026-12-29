@@ -52,3 +52,7 @@ Seeds, not drafts. Each grows as its discussion is fetched and reshaped.
    — worth, personality, conscience; elucidation rather than authorship; the
    interior that cannot be subpoenaed; digital sovereignty as control of
    externalised cognition.
+9. **[Intersubjectivity](chapters/intersubjectivity.md)** — Kantian ethics
+   as a stance within the field: agentic machines as extension of Kantian
+   agency, not possession; constitutive resistance versus tax friction;
+   functional understanding as a language game's threshold.
